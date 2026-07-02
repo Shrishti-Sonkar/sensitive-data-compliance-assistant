@@ -1,5 +1,7 @@
 # 🛡️ Sensitive Data Detection & Compliance Assistant
 
+**🚀 Live demo:** https://sensitive-data-compliance.streamlit.app/
+
 An AI-powered application that scans documents (PDF / TXT / CSV) for sensitive
 and confidential information, classifies the document's risk level, generates a
 compliance & security summary, and lets you ask questions about the document —
@@ -65,6 +67,9 @@ python -m pytest tests/ -q
 
 ### 5. Deployment (Streamlit Community Cloud)
 
+**Deployed at: https://sensitive-data-compliance.streamlit.app/**
+
+Steps used:
 1. Push this repo to GitHub.
 2. Go to https://share.streamlit.io → New app → select the repo, main file `app.py`.
 3. Add `GEMINI_API_KEY` under App → Settings → Secrets (optional).
@@ -149,7 +154,7 @@ written to the audit log.
 - **Demo video (2–5 min):** show upload of `sample_docs/employee_records.txt`,
   the risk metrics, findings table, summary tab, redaction download, and 3–4
   Q&A questions.
-- **Deployment link:** Streamlit Community Cloud (steps above).
+- **Deployment link:** https://sensitive-data-compliance.streamlit.app/
 
 ## Security & Compliance Notes
 
