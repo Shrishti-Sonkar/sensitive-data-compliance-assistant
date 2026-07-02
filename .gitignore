@@ -5,3 +5,4 @@ audit_log.jsonl
 .venv/
 venv/
 .pytest_cache/
+.claude/
