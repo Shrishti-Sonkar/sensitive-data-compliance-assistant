@@ -1,0 +1,24 @@
+CONFIDENTIAL — INTERNAL USE ONLY
+TechFleet Pvt Ltd — Employee Records Extract
+Generated: 2026-06-15
+
+Employee: Rahul Sharma
+Employee ID: EMP-10234
+Email: rahul.sharma@techfleet.in
+Phone: +91 98765 43210
+Aadhaar: 2341 2341 2346
+PAN: ABCDE1234F
+Bank A/c No: 123456789012
+IFSC: SBIN0001234
+
+Employee: Priya Verma
+Employee ID: EMP_20456
+Email: priya.verma@techfleet.in
+Phone: 9123456789
+
+Payment card on file (corporate): 4111 1111 1111 1111
+
+--- System integration notes (DO NOT DISTRIBUTE) ---
+password: Tf#2026!secure
+api_key = "a1b2c3d4e5f6g7h8i9j0k1l2"
+AWS key: AKIAIOSFODNN7EXAMPLE
